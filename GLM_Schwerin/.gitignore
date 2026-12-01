@@ -1,0 +1,23 @@
+# local files of R, RStudio, Python and the operating system
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+*.pyc
+.venv/
+venv/
+README.html
+.DS_Store
+Thumbs.db
+
+# data, model and results: in the data archive (Zenodo), not in the repository
+inputs/
+observations/
+results/
+runs/
+glm_4.0.0/
+
+# output of GLM run directly with a namelist from results/ (glm.exe --nml ...)
+output/
+output_heatpump_*/
+*.nc
