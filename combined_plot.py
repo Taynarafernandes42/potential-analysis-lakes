@@ -83,7 +83,7 @@ def plot_combined_map(cfg, lakes_theoretical, compare_df):
         states_econ = states_econ.merge(agg, on=name_col, how="left")
         states_econ["Total_GWh"] = states_econ["Total_GWh"].fillna(0)
         states_econ["highlight"] = np.select(
-            [states_econ["Total_GWh"] > 100, states_econ["Total_GWh"] > 0.0001],
+            [states_econ["Total_GWh"] > 100, states_econ["Total_GWh"] > 0.1],
             [2, 1], default=0
         )
     else:
@@ -175,8 +175,8 @@ def plot_combined_map(cfg, lakes_theoretical, compare_df):
             # Legend with district highlighting
             pot_label = "Economic potential" if lang == "en" else "Wirtschaftliches Potenzial"
             lake_label = "Lakes" if lang == "en" else "Seen"
-            dist_lo = ("Districts with potential (>100 kWh)" if lang == "en"
-                       else "Kreise mit Potenzial (>100 kWh)")
+            dist_lo = ("Districts with potential (>100 MWh)" if lang == "en"
+                       else "Kreise mit Potenzial (>100 MWh)")
             dist_hi = ("Districts with potential (>100 GWh)" if lang == "en"
                        else "Kreise mit Potenzial (>100 GWh)")
             ax.legend(handles=[
