@@ -1,0 +1,15 @@
+# Python 3.12. Tested with numpy 2.5, pandas 3.0, netCDF4 1.7.4, matplotlib 3.11, geopandas 1.2.0,
+# shapely 2.2.0, demandlib 0.2.2, holidays 0.108 and cdsapi 0.7.7.
+numpy>=2.0
+pandas>=2.0
+netCDF4>=1.6
+matplotlib>=3.8
+
+# case study (steps 3b and 3d) and hypsograph (preprocessing/build_hypsograph.py)
+geopandas>=1.0
+shapely>=2.0
+demandlib>=0.2
+holidays>=0.50
+
+# ERA5 download (preprocessing/download_era5.py) only
+cdsapi>=0.7
