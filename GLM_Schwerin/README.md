@@ -7,7 +7,7 @@ repository.
 
 ## Data
 
-The input data, the GLM 4.0.0 executable (Windows) and the results are on Zenodo. Unzip
+The input data, the GLM 4.0.0 executable (Windows) and the results are on Zenodo (10.5281/zenodo.24714243). Unzip
 `inputs.zip`, `results.zip` and `glm_4.0.0.zip` into this folder.
 
 The observed temperature profiles and the bathymetry of Lake Schwerin are not public and can be requested from
