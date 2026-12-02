@@ -248,10 +248,12 @@ def save_case_study_plot(fig, stem):
     """Save a case-study figure as PDF and SVG in the results folder."""
     pdf_path = OUTPUT_DIR / f"{stem}.pdf"
     svg_path = OUTPUT_DIR / f"{stem}.svg"
+    jpg_path = OUTPUT_DIR / f"{stem}.jpg"
     fig.savefig(pdf_path, format="pdf", dpi=300, bbox_inches="tight")
     fig.savefig(svg_path, format="svg", bbox_inches="tight")
+    fig.savefig(jpg_path, format="jpg", dpi=300, bbox_inches="tight")
     plt.close(fig)
-    print(f"  > Plot saved: {stem}.pdf and {stem}.svg")
+    print(f"  > Plot saved: {stem}.pdf, {stem}.svg and {stem}.jpg")
 
 
 # ============================================================
@@ -1397,8 +1399,9 @@ def compare_lake_temperatures(selected_year=None):
     stem = "lake_temperature_comparison"
     fig.savefig(OUTPUT_BASE_DIR / f"{stem}.pdf", format="pdf", dpi=300, bbox_inches="tight")
     fig.savefig(OUTPUT_BASE_DIR / f"{stem}.svg", format="svg", bbox_inches="tight")
+    fig.savefig(OUTPUT_BASE_DIR / f"{stem}.jpg", format="jpg", dpi=300, bbox_inches="tight")
     plt.close(fig)
-    print(f"  > Plot saved: {stem}.pdf and {stem}.svg")
+    print(f"  > Plot saved: {stem}.pdf, {stem}.svg and {stem}.jpg")
 
     return df_yr, df_mon
 

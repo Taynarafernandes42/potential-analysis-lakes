@@ -735,6 +735,7 @@ def _plot_project_size_distribution(cfg, df, cap_MW, limited_by, thr_MW, lang):
     out.parent.mkdir(parents=True, exist_ok=True)
     plt.savefig(out, dpi=300, bbox_inches="tight")
     plt.savefig(out.with_suffix(".svg"), bbox_inches="tight")
+    plt.savefig(out.with_suffix(".jpg"), format="jpg", dpi=300, bbox_inches="tight")
     plt.close(fig)
     print(f"  Project size plot saved: {out}")
 
@@ -802,6 +803,7 @@ def plot_scatter(cfg, ei_data, dist_data, heat_data, utilized_mask=None, actual_
     plt.savefig(out, format="png", dpi=300, bbox_inches="tight")
     plt.savefig(out.with_suffix(".pdf"), format="pdf", dpi=300, bbox_inches="tight")
     plt.savefig(out.with_suffix(".svg"), format="svg", dpi=300, bbox_inches="tight")
+    plt.savefig(out.with_suffix(".jpg"), format="jpg", dpi=300, bbox_inches="tight")
     plt.close(fig)
 
 
@@ -943,6 +945,7 @@ def plot_map(cfg, compare_df):
     Path(cfg.economic_map_plot_path).parent.mkdir(parents=True, exist_ok=True)
     plt.savefig(cfg.economic_map_plot_path, format="pdf", dpi=300, bbox_inches="tight")
     plt.savefig(cfg.economic_map_plot_path.replace(".pdf", ".svg"), bbox_inches="tight")
+    plt.savefig(cfg.economic_map_plot_path.replace(".pdf", ".jpg"), format="jpg", dpi=300, bbox_inches="tight")
     plt.close(fig)
 
 
@@ -1110,6 +1113,7 @@ def plot_sensitivity(cfg, df_sens, params_base):
     Path(cfg.economic_sensitivity_plot_path).parent.mkdir(parents=True, exist_ok=True)
     plt.savefig(cfg.economic_sensitivity_plot_path, format="pdf", dpi=300, bbox_inches="tight")
     plt.savefig(cfg.economic_sensitivity_plot_path.replace(".pdf", ".svg"), dpi=150, bbox_inches="tight")
+    plt.savefig(cfg.economic_sensitivity_plot_path.replace(".pdf", ".jpg"), format="jpg", dpi=300, bbox_inches="tight")
     plt.close(fig)
     print(f"  Sensitivity plot saved: {cfg.economic_sensitivity_plot_path}")
 

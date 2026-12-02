@@ -112,4 +112,5 @@ def plot_sensitivity(cfg, df_sens):
     Path(cfg.technical_sensitivity_plot_path).parent.mkdir(parents=True, exist_ok=True)
     plt.savefig(cfg.technical_sensitivity_plot_path, format="pdf", dpi=300, bbox_inches="tight")
     plt.savefig(cfg.technical_sensitivity_plot_path.replace(".pdf", ".svg"), bbox_inches="tight")
+    plt.savefig(cfg.technical_sensitivity_plot_path.replace(".pdf", ".jpg"), format="jpg", dpi=300, bbox_inches="tight")
     plt.close()

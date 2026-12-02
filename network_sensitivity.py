@@ -175,6 +175,7 @@ def plot_network_sensitivity(cfg, df, out_path):
     out_path.parent.mkdir(parents=True, exist_ok=True)
     plt.savefig(out_path, dpi=300, bbox_inches="tight")
     plt.savefig(out_path.with_suffix(".svg"), bbox_inches="tight")
+    plt.savefig(out_path.with_suffix(".jpg"), format="jpg", dpi=300, bbox_inches="tight")
     plt.close(fig)
     print(f"  Plot saved: {out_path}")
 

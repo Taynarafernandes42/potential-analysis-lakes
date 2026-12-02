@@ -216,5 +216,6 @@ def plot_combined_map(cfg, lakes_theoretical, compare_df):
     Path(out_path).parent.mkdir(parents=True, exist_ok=True)
     plt.savefig(out_path, format="pdf", dpi=300, bbox_inches="tight")
     plt.savefig(out_path.replace(".pdf", ".svg"), bbox_inches="tight")
+    plt.savefig(out_path.replace(".pdf", ".jpg"), format="jpg", dpi=300, bbox_inches="tight")
     plt.close(fig)
     print(f"  Combined map saved: {out_path}")

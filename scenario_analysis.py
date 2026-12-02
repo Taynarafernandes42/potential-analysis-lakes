@@ -171,6 +171,7 @@ def plot_scenarios(cfg, df):
     out.parent.mkdir(parents=True, exist_ok=True)
     plt.savefig(out, dpi=300, bbox_inches="tight")
     plt.savefig(out.with_suffix(".svg"), bbox_inches="tight")
+    plt.savefig(out.with_suffix(".jpg"), format="jpg", dpi=300, bbox_inches="tight")
     plt.close(fig)
     print(f"  Scenario plot saved: {out}")
 

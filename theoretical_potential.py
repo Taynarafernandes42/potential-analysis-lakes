@@ -130,4 +130,5 @@ def plot(cfg, lakes):
     Path(cfg.theoretical_plot_path).parent.mkdir(parents=True, exist_ok=True)
     plt.savefig(cfg.theoretical_plot_path, format="pdf", dpi=300, bbox_inches="tight")
     plt.savefig(cfg.theoretical_plot_path.replace(".pdf", ".svg"), bbox_inches="tight")
+    plt.savefig(cfg.theoretical_plot_path.replace(".pdf", ".jpg"), format="jpg", dpi=300, bbox_inches="tight")
     plt.close()
